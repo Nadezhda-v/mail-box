@@ -1,0 +1,32 @@
+.mail-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  
+  &__toolbar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  &__content {
+    margin-top: 16px;
+    border-top: 1px solid #ececec;
+    padding-top: 12px;
+    white-space: pre-wrap;
+    line-height: 1.45;
+  }
+
+  &__error {
+    color: #d92424;
+    margin-top: 8px;
+  }
+
+  &__inbox-meta {
+    color: #5a5a5a;
+    font-size: 0.9rem;
+    margin: 0 0 10px;
+    line-height: 1.4;
+  }
+}

@@ -1,0 +1,20 @@
+# dependencies
+/node_modules
+.idea
+package-lock.json
+
+# production
+/build
+
+# misc
+.env
+# .env.local
+.DS_Store
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+
+localhost-privkey.pem
+localhost-cert.pem

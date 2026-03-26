@@ -1,0 +1,76 @@
+.mail-list {
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  overflow: hidden;
+  
+  &__item {
+    display: grid;
+    grid-template-columns: 30px 1fr auto;
+    gap: 10px;
+    align-items: center;
+    border-bottom: 1px solid #f0f0f0;
+    padding: 12px;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    .input {
+      display: flex;
+    }
+  }
+
+  &__subject {
+    font-weight: 600;
+    margin: 10px 0;
+  }
+
+  &__meta {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+
+  &__snippet {
+    color: #444;
+    font-size: 13px;
+  }
+
+  &__button {
+    text-align: left;
+    background: transparent;
+    cursor: initial;
+  }
+
+  &__checkbox {
+    cursor: pointer;
+  }
+
+  &__empty {
+    color: #666;
+    font-size: 14px;
+    padding: 14px;
+  }
+
+  &__delete {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: #aaa;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+    flex-shrink: 0;
+
+    &:hover {
+      background: #fdecea;
+      color: #d92424;
+    }
+  }
+}

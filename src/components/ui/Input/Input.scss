@@ -1,0 +1,17 @@
+.input {
+  flex: 1 1 auto;
+
+  &__label {
+    margin-right: 8px;
+  }
+
+  &__field {
+    &:not([type='checkbox']):not([type='radio']) {
+      width: 100%;
+      border: 1px solid #cbcbcb;
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 14px;
+    }
+  }
+}
